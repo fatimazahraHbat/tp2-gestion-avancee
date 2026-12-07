@@ -24,4 +24,4 @@ function ajouterapprenant() {
 
 function supprimerapprenant(bouton) {
   bouton.parentElement.remove();
-}
+}// Commentaire inutile pour l'exercice
